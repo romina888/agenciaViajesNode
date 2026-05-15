@@ -1,0 +1,30 @@
+extends ./layout/index.pug
+
+block contenido 
+    main.container.mt-5 
+        .row 
+            .col-md-5   
+                img(src="img/nosotros.jpg", alt="imagen sobre nosotros", class="img-fluid")
+            .col-md-7   
+                h1=pagina
+                blockquote Creemos que viajar es una de las mejores formas de descubrir el mundo, conocer nuevas culturas y crear recuerdos que duran toda la vida.
+                p Somos una agencia de viajes dedicada a ayudar a las personas a vivir experiencias únicas en diferentes destinos del mundo. Nuestro objetivo es ofrecer viajes seguros, organizados y accesibles para todo tipo de viajeros, ya sea que busquen aventura, descanso o descubrir nuevas culturas.
+                p Trabajamos cuidadosamente seleccionando los mejores destinos, alojamientos y actividades para garantizar una experiencia inolvidable. Nuestro equipo está siempre disponible para asesorarte y ayudarte a encontrar el viaje ideal según tus gustos, tus fechas y tu presupuesto.
+
+    .listado-iconos
+        .container.mt-5.py-5.text-center 
+            .row 
+                .col-md-4 
+                    img(src="img/icono_seguridad.svg", alt="icono seguridad", class="img-fluid mb-4")
+                    h2.mb-4 Seguridad
+                    p Trabajamos con proveedores confiables y organizamos cada detalle de tu viaje para que puedas disfrutar con total tranquilidad desde el inicio hasta el regreso.
+
+                .col-md-4 
+                    img(src="img/icono_destinos.svg", alt="icono destinos", class="img-fluid mb-4")
+                    h2.mb-4 Mejores Destinos
+                    p Seleccionamos cuidadosamente los destinos más atractivos del mundo para ofrecerte experiencias únicas, paisajes increíbles y culturas fascinantes.
+
+                .col-md-4 
+                    img(src="img/icono_precios.svg", alt="icono precios", class="img-fluid mb-4")
+                    h2.mb-4 Los Mejores Precios
+                    p Ofrecemos paquetes competitivos y promociones especiales para que puedas viajar más pagando menos, sin sacrificar calidad.
